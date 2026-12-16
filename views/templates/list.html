@@ -1,0 +1,22 @@
+<section>
+  <h2>Lisa raamat</h2>
+  $error
+  <form method="post" action="/add" class="add-form">
+    <input name="title" placeholder="Pealkiri" required>
+    <input name="author" placeholder="Autor" required>
+    <input name="year" type="number" placeholder="Aasta" required>
+    <button type="submit">Lisa</button>
+  </form>
+</section>
+
+<section>
+  <h2>Raamatud ($count)</h2>
+  <table>
+    <thead>
+      <tr><th>Pealkiri</th><th>Autor</th><th>Aasta</th><th></th></tr>
+    </thead>
+    <tbody>
+      $rows
+    </tbody>
+  </table>
+</section>
